@@ -1,0 +1,11 @@
+# Optional Basic Pitch polyphonic transcription stack.
+# Install into the BENZEE .venv after selecting a compatible ONNX/PyTorch setup.
+basic-pitch==0.4.0
+onnxruntime>=1.16
+pretty-midi>=0.2.9
+mir-eval>=0.6
+resampy>=0.2.2,<0.4.3
+setuptools<81
+scikit-learn
+librosa>=0.10.2
+soundfile>=0.12.1

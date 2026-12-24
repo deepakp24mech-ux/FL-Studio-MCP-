@@ -1,0 +1,5 @@
+# Optional heavyweight audio models. Install only when stem separation is needed.
+# PyTorch wheels should be selected for the user's CUDA/CPU configuration.
+demucs>=4.0.1
+soundfile>=0.12.1
+librosa>=0.10.2

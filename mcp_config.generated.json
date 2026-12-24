@@ -1,0 +1,11 @@
+{
+    "mcpServers":  {
+                       "benzee-master-pro":  {
+                                                 "command":  "D:\\BENZEE_MASTER_PRO_FINAL_v1.3.2\\BENZEE_MASTER_PRO_FINAL_v1.3.2\\.venv\\Scripts\\python.exe",
+                                                 "args":  [
+                                                              "D:\\BENZEE_MASTER_PRO_FINAL_v1.3.2\\BENZEE_MASTER_PRO_FINAL_v1.3.2\\run_benzee_unified.py"
+                                                          ],
+                                                 "cwd":  "D:\\BENZEE_MASTER_PRO_FINAL_v1.3.2\\BENZEE_MASTER_PRO_FINAL_v1.3.2"
+                                             }
+                   }
+}

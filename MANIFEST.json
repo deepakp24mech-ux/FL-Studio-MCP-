@@ -1,0 +1,39 @@
+{
+  "name": "BENZEE MASTER PRO UNIFIED",
+  "version": "1.3.2",
+  "upstream_source": "user-uploaded rosasynthesiz/flstudio-mcp repository",
+  "upstream_core_tools": 96,
+  "upstream_benzee_extension_tools": 3,
+  "additional_benzee_production_tools": 29,
+  "combined_unique_tool_declarations": 128,
+  "single_mcp_server": true,
+  "single_python_environment": true,
+  "entrypoint": "run_benzee_unified.py",
+  "client_config": "mcp_config.unified.json",
+  "tests_passed": 49,
+  "live_windows_fl_studio_tested": false,
+  "new_capabilities": [
+    "calibrated Plugin Picker search and first-result selection with exact live generator/effect readback",
+    "effect loading supports explicit Mixer track and effect slot coordinates",
+    "multitrack MIDI import polls Channel Rack and Playlist track-count changes with screenshots",
+    "sequential Channel Rack-to-Mixer routing with complete before/after target verification",
+    "Mixer insert naming, gain and pan writes followed by per-insert live readback",
+    "end-to-end build stops when plugin, routing or Mixer stages are unverified",
+    "calibrated native FL Studio Render dialog automation with stable-file wait and FFprobe",
+    "end-to-end FL Studio build orchestrator",
+    "Basic Pitch polyphonic transcription with optional CREPE monophonic melody",
+    "Demucs stem-wise pitched transcription and heuristic drum onset classification",
+    "49-test suite includes exact plugin matching and complete channel-routing verification regression tests"
+  ],
+  "known_limitations": [
+    "Plugin Picker, MIDI import and channel routing require a Windows interactive desktop and one-time GUI coordinate calibration.",
+    "The MIDI importer creates initial patterns/arrangement, but exact Playlist clip bar positions require visual acceptance checking.",
+    "Mixer automation configures the existing insert bank; it does not create unlimited new Mixer insert objects.",
+    "The complete GUI workflow has not been live-tested on the user's Windows FL Studio installation.",
+    "Native rendering still requires calibrated Render dialog coordinates and local validation.",
+    "Perfect audio-to-MIDI reconstruction cannot be guaranteed; transcriptions require review."
+  ],
+  "architecture": "one_zip_one_repository_one_python_environment_one_mcp_server",
+  "release_status": "automation_hardened_release_candidate",
+  "installer_python": "3.12 x64 isolated virtual environment; existing Python installations preserved"
+}
