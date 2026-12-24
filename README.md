@@ -3,6 +3,7 @@
 A single integrated distribution combining the user-uploaded FL Studio MCP GitHub project with BENZEE music-production engines. It is delivered as **one ZIP, one repository folder, one Python environment, one MCP server process and one MCP client entry**.
 
 ## Included capabilities
+![Uploading Benzee AI Music Studio Banner.png…]()
 
 - Original FL Studio MCP control implementation and its upstream MIT license.
 - 96 original core FL Studio tools plus 3 upstream BENZEE integration tools.
