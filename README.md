@@ -1,7 +1,7 @@
 # BENZEE AI MUSIC PRODUCER — MASTER PRO UNIFIED
 
 A single integrated distribution combining the user-uploaded FL Studio MCP GitHub project with BENZEE music-production engines. It is delivered as **one ZIP, one repository folder, one Python environment, one MCP server process and one MCP client entry**.
-https://github.com/deepakp24mech-ux/FL-Studio-MCP-/blob/0c48c7af0b846d682cc87df0b903d101c03d858d/Benzee%20AI%20Music%20Producer%20Studio.png
+![image alt](https://github.com/deepakp24mech-ux/FL-Studio-MCP-/blob/0c48c7af0b846d682cc87df0b903d101c03d858d/Benzee%20AI%20Music%20Producer%20Studio.png)
 
 ## Included capabilities
 
